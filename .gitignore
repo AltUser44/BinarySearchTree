@@ -1,0 +1,25 @@
+# Visual Studio build / user files
+.vs/
+*.user
+*.suo
+*.vcxproj.user
+x64/Debug/
+
+# Visual C++ compiled files
+*.obj
+*.o
+*.exe
+*.ilk
+*.pdb
+*.idb
+
+# Generated files
+*.log
+
+# Ignore compiled archives and libraries
+*.lib
+*.dll
+
+# Ignore Mac/Unix metadata
+._*
+*.DS_Store
